@@ -35,7 +35,7 @@ Ensure you have the following installed:
 Model Accuracy: 0.96
 Balanced Accuracy: 0.95
 Enter the sepal.length and petal.length for the iris in the format 'sepal_length, petal_length': 5.1,1.8
-Predicted Label: Virginica
+Predicted Label: Virginica   ```
 
 
 ## Notes
