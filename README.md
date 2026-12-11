@@ -48,7 +48,7 @@ Modify the dataset loading path in the script if necessary.
 
 
 ## License
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 Developed by [김아현](https://github.com/beep3264)
